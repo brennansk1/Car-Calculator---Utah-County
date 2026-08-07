@@ -1,0 +1,8 @@
+# Your listing database — built from your own searches, never committed.
+listings.js
+listings.json
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
