@@ -27,6 +27,21 @@ No install, no build step, no server. It works offline.
 Fill in four things — year, make and model, mileage, asking price — and press
 **Generate report**. Everything else has a sensible default.
 
+Financing defaults to **4.99% APR with $2,000 down**. Change both in section 03 if your
+terms differ.
+
+### "What can I afford at $X a month?"
+
+Put an **all-in monthly budget** in section 03 — and optionally a cap on the loan payment
+itself — and the report names the most expensive car that fits, at your rate and term:
+
+> At 4.99% over 60 months with $2,000 down, the most you can spend is **$8,903** — that
+> lands at $150 a month in payment and $434 all in.
+
+The all-in figure is *cash out of your account*: payment, insurance, fuel, upkeep,
+registration and inspection. It deliberately excludes depreciation — that is a real cost and
+the ownership total counts it, but it is not a monthly bill.
+
 ---
 
 ## Set up for Utah County
